@@ -12,7 +12,9 @@ I don't ship demos. I ship tools that run in production.
 
 **[Mielkowa Dolina ERP](https://github.com/kaszanisko/mielkowa-dolina-erp)** — a full production ERP + HACCP system for an artisan cheese dairy, **live on a real farm**. Offline-first PWA, Google Apps Script backend, AI advisor, and a secure Cloudflare Workers proxy with per-tenant rate-limiting. I run the dairy; I built the software it runs on.
 
-*More projects (MRP engine, CBAM automation, local-LLM assistants) are being prepared for release.*
+*Built at work:* an internal **MRP / purchasing-planning tool** for an automotive Tier supplier — Python, Pandas, Streamlit, with an AI planning module and sea-freight logistics tracking *(proprietary — not public)*.
+
+*In preparation:* CBAM automation, local-LLM assistants.
 
 ---
 
