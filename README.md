@@ -1,41 +1,33 @@
 # Artur Mielko
 
-**Production Manager (13 yrs, automotive Tier supplier) — building practical Industry 4.0 & AgriTech tools.**
+**Deputy General Director — procurement & regulatory compliance, automotive Tier supplier (Lublin, Poland).** 13 years in manufacturing and purchasing.
 
-By day I run manufacturing operations: production planning, JIT, lean, quality systems. After hours I build working software that solves the same problems from the other side — ERP, MRP, HACCP, cost control — with Python, JavaScript, and local/cloud AI.
+By day: strategic sourcing (spring steel, components), supplier contracts and negotiations, and EU regulatory compliance — CBAM, PPWR, REACH/SVHC, steel safeguard quotas. After hours I build software that solves the same problems from the other side — ERP, MRP, HACCP, cost control — with Python, JavaScript, and local/cloud AI.
 
 I don't ship demos. I ship tools that run in production.
 
----
+## Featured project
 
-### Featured project
+**Mielkowa Dolina ERP** — a production ERP + HACCP system for an artisan cheese dairy, running daily on a real farm for two years (two users). Offline-first PWA, Google Apps Script backend, AI advisor, and a secure Cloudflare Workers proxy with per-tenant rate-limiting. I run the dairy; I built the software it runs on.
 
-**[Mielkowa Dolina ERP](https://github.com/kaszanisko/mielkowa-dolina-erp)** — a full production ERP + HACCP system for an artisan cheese dairy, **live on a real farm**. Offline-first PWA, Google Apps Script backend, AI advisor, and a secure Cloudflare Workers proxy with per-tenant rate-limiting. I run the dairy; I built the software it runs on.
+**Built at work** (proprietary — not public): NBP exchange-rate integration with the ERP (~45k PLN/year saved), CBAM calculation automation, operational dashboards for the purchasing department (material in transit, containers) in daily use by the team, and a production planning system in Excel + Power Query.
 
-*Built at work:* an internal **MRP / purchasing-planning tool** for an automotive Tier supplier — Python, Pandas, Streamlit, with an AI planning module and sea-freight logistics tracking *(proprietary — not public)*.
+## What I work with
 
-*In preparation:* CBAM automation, local-LLM assistants.
+Procurement & compliance — strategic sourcing · contracts and GTC · Total Landed Cost · Incoterms · CBAM, PPWR, REACH/SVHC, ELV, EUDR · steel safeguard quotas, CN classification
 
----
+Manufacturing — production planning, JIT, lean, optimization · quality systems (ISO 9001, FMEA, 8D, 5 Why) · robotics & PLC
 
-### What I work with
+Code — Python (Pandas, Streamlit) · React + Tailwind · Google Apps Script · Cloudflare Workers · Linux
 
-**Manufacturing** — production planning, JIT, lean, optimization · quality systems (ISO 9001, FMEA, 8D, 5 Why) · ERP, robotics & PLC
+AI — local LLMs (llama.cpp, Mistral, PLLuM) · RAG · prompt engineering · OpenRouter / Gemini / Claude APIs
 
-**Code** — Python (Pandas, Streamlit) · React + Tailwind · Google Apps Script · Cloudflare Workers · Linux
+Data — ERP Comarch CDN · Excel + Power Query decision tools
 
-**AI** — local LLMs (llama.cpp, Mistral, PLLuM) · RAG · prompt engineering · OpenRouter / Gemini / Claude APIs
-
-**Data** — Excel + Power Query decision tools
-
----
-
-### Focus
+## Focus
 
 Industry 4.0 and AgriTech — practical AI and automation for small and mid-sized manufacturers. Open to remote work and consulting.
 
----
+## Contact
 
-### Contact
-
-**Email:** [mielko@onet.pl](mailto:mielko@onet.pl)
+Email: mielko@onet.pl · [LinkedIn](https://www.linkedin.com/in/arturmielko) · [pl-ai.pl](https://pl-ai.pl)
