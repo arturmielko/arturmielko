@@ -20,6 +20,8 @@ I build with AI assistance and I don't pretend otherwise. What is mine: the prob
 
 ## What I work with
 
+ERP — **Comarch ERP XL** (daily user, current release; purchasing, warehouse, internal and transport documents, SAD customs documents, traceability, quality control) · data extraction and reconciliation against external systems
+
 Process — end-to-end process design · standardisation · KPIs and governance · change rollout · lean, ISO 9001, FMEA, 8D, 5 Why
 
 Procurement & compliance — strategic sourcing · contracts and GTC · Total Landed Cost · Incoterms · CBAM, PPWR, REACH/SVHC, ELV, EUDR · steel safeguard quotas, CN classification
@@ -28,7 +30,7 @@ Code — Python (Pandas, Streamlit) · React + Tailwind · Google Apps Script ·
 
 AI — local LLMs (llama.cpp, Mistral, PLLuM) · RAG · prompt design · OpenRouter / Gemini / Claude APIs
 
-Data — ERP Comarch CDN · Excel + Power Query decision tools
+Data — Excel + Power Query decision tools · SQL/SQLite
 
 ## Focus
 
